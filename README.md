@@ -103,6 +103,19 @@ Lander-Orbiter Store and Forward Communication Link.
 </tr>
 </table>
 
+### 🔐 Digital Security Lock System
+
+An electronic security system developed using the 8051 microcontroller, featuring password-based authentication and secure access control through an LCD interface.
+
+
+<a href="https://github.com/suryaaaryan24suryaa-web/Digital-Security-Lock-System">
+  <img src="https://img.shields.io/badge/View_Project-087EA4?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</td>
+</tr>
+</table>
+
 ---
 
 <!-- ============== GITHUB STATISTICS ============== -->
@@ -203,19 +216,36 @@ Lander-Orbiter Store and Forward Communication Link.
 
 <!-- ============== FOOTER ============== -->
 
+<!-- ============== SPACE FOOTER ============== -->
+
+<!-- ============== SPACE FOOTER ============== -->
+
+<!-- ============== SPACE FOOTER ============== -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F3B65,100:00B4D8&height=110&section=footer&animation=fadeIn" width="100%" />
+</p>
+
+<h2 align="center">
+  🌌 Thanks for Visiting My GitHub Profile! 🚀
+</h2>
+
+<h1 align="center">
+  ✨ SURYAA ARYAN ✨
+</h1>
+
 <h3 align="center">
-  🌌 Thanks for visiting my GitHub profile!
+  Electronics & Communication Engineering Student
 </h3>
 
 <p align="center">
-  <i>Dream Beyond Limits | Explore the Unknown | Build the Future</i>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1500&color=00D9FF&center=true&vCenter=true&width=650&lines=Dream+Beyond+Limits;Explore+the+Unknown;Build+the+Future;The+Universe+is+Waiting+to+be+Explored" />
 </p>
 
 <p align="center">
-  🚀 The universe is waiting to be explored.
+  <i>✦ Dream Beyond Limits | Explore the Unknown | Build the Future ✦</i>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00B4D8,50:0F3B65,100:020617&height=90&section=footer" width="100%" />
+  🚀 &nbsp; <b>KEEP EXPLORING. KEEP BUILDING.</b> &nbsp; 🚀
 </p>
-```
