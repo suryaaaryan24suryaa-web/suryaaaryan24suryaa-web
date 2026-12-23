@@ -122,14 +122,22 @@ A communication system exploring store-and-forward architecture for reliable dat
 
 <!-- =============== GITHUB STATS =============== -->
 
-<h2 align="center">📊 GitHub Statistics</h2>
+<h2 align="center">💗 GitHub Statistics</h2>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=suryaaaryan24suryaa-web&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&include_all_commits=true" width="90%" alt="GitHub Stats"/>
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=suryaaaryan24suryaa-web&show_icons=true&theme=default&bg_color=FFF0F6&title_color=FF69B4&icon_color=FF69B4&text_color=555555&border_color=F8BBD0"
+    height="180"
+    alt="GitHub Statistics"
+  />
 </p>
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=suryaaaryan24suryaa-web&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0" width="60%" alt="Top Languages"/>
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=suryaaaryan24suryaa-web&layout=compact&bg_color=FFF0F6&title_color=FF69B4&text_color=555555&border_color=F8BBD0"
+    height="150"
+    alt="Most Used Languages"
+  />
 </p>
 
 ---
