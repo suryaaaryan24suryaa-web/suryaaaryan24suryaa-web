@@ -103,18 +103,6 @@ Lander-Orbiter Store and Forward Communication Link.
 </tr>
 </table>
 
-### 🔐 Digital Security Lock System
-
-An electronic security system developed using the 8051 microcontroller, featuring password-based authentication and secure access control through an LCD interface.
-
-
-<a href="https://github.com/suryaaaryan24suryaa-web/Digital-Security-Lock-System">
-  <img src="https://img.shields.io/badge/View_Project-087EA4?style=for-the-badge&logo=github&logoColor=white" />
-</a>
-
-</td>
-</tr>
-</table>
 
 ---
 
