@@ -195,11 +195,11 @@ Lander-Orbiter Store and Forward Communication Link.
   <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<a href="YOUR_PORTFOLIO_URL">
+<a href="https://suryaaaryan24suryaa-web.github.io/Suryaa-3D-Portfolio/">
   <img src="https://img.shields.io/badge/Portfolio-DA70D6?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
-<a href="YOUR_RESUME_URL">
+<a href="https://github.com/suryaaaryan24suryaa-web/Suryaa-3D-Portfolio/blob/main/resume.pdf">
   <img src="https://img.shields.io/badge/Resume-00B4D8?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
 </a>
 
