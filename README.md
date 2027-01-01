@@ -1,4 +1,3 @@
-
 <!-- ============== SPACE HEADER ============== -->
 
 <p align="center">
@@ -103,7 +102,6 @@ Lander-Orbiter Store and Forward Communication Link.
 </tr>
 </table>
 
-
 ---
 
 <!-- ============== GITHUB STATISTICS ============== -->
@@ -112,15 +110,15 @@ Lander-Orbiter Store and Forward Communication Link.
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=suryaaaryan24suryaa-web&show_icons=true&theme=tokyonight&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api?username=suryaaaryan24suryaa-web&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true"
     height="180"
-    alt="GitHub Stats"
+    alt="GitHub Statistics"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=suryaaaryan24suryaa-web&layout=compact&theme=tokyonight&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=suryaaaryan24suryaa-web&layout=compact&theme=tokyonight&hide_border=true"
     height="150"
     alt="Most Used Languages"
   />
@@ -136,7 +134,7 @@ Lander-Orbiter Store and Forward Communication Link.
   <img
     src="https://streak-stats.demolab.com?user=suryaaaryan24suryaa-web&theme=tokyonight&hide_border=true"
     width="90%"
-    alt="GitHub Streak"
+    alt="GitHub Contribution Streak"
   />
 </p>
 
@@ -156,84 +154,17 @@ Lander-Orbiter Store and Forward Communication Link.
 </p>
 
 <p align="center">
-  <i>Click above to see your actual GitHub contribution history.</i>
+  <i>Click above to explore my GitHub contribution history.</i>
 </p>
 
 ---
 
-<!-- ============== CONTRIBUTION SNAKE ============== -->
+<!-- ============== PINK SPACE CONTRIBUTION SNAKE ============== -->
 
-<h2 align="center">🐍 Watch My Contributions!</h2>
+<h2 align="center">
+  🌌 My Contribution Universe 🐍
+</h2>
 
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/suryaaaryan24suryaa-web/suryaaaryan24suryaa-web/output/github-contribution-grid-snake.svg"
-    width="100%"
-    alt="Contribution Snake"
-  />
-</p>
-
----
-
-<!-- ============== CONNECT ============== -->
-
-<h2 align="center">📡 Let's Connect</h2>
-
-<p align="center">
-  Always excited to connect with developers, engineers,
-  innovators and space enthusiasts!
-</p>
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/suryaa-aryan-57145a384/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<a href="https://x.com/suryaa_22aryan">
-  <img src="https://img.shields.io/badge/Follow_on_X-000000?style=for-the-badge&logo=x&logoColor=white" />
-</a>
-
-<a href="mailto:suryaaaryan24suryaa@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-</p>
-
----
-
-<!-- ============== FOOTER ============== -->
-
-<!-- ============== SPACE FOOTER ============== -->
-
-<!-- ============== SPACE FOOTER ============== -->
-
-<!-- ============== SPACE FOOTER ============== -->
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F3B65,100:00B4D8&height=110&section=footer&animation=fadeIn" width="100%" />
-</p>
-
-<h2 align="center">
-  🌌 Thanks for Visiting My GitHub Profile! 🚀
-</h2>
-
-<h1 align="center">
-  ✨ SURYAA ARYAN ✨
-</h1>
-
-<h3 align="center">
-  Electronics & Communication Engineering Student
-</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1500&color=00D9FF&center=true&vCenter=true&width=650&lines=Dream+Beyond+Limits;Explore+the+Unknown;Build+the+Future;The+Universe+is+Waiting+to+be+Explored" />
-</p>
-
-<p align="center">
-  <i>✦ Dream Beyond Limits | Explore the Unknown | Build the Future ✦</i>
-</p>
-
-<p align="center">
-  🚀 &nbsp; <b>KEEP EXPLORING. KEEP BUILDING.</b> &nbsp; 🚀
-</p>
+    src="https://readme-typing-svg.demolab.com?font=Orbitron&size=15&pause=1200&color=EF93C4&center=true&vCenter=true&width=650&lines=Every+Commit+Tells+a+Story;Consistency+
