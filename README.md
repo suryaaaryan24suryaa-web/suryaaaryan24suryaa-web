@@ -6,9 +6,7 @@
 
 <h1 align="center">Hey there, I'm Suryaa Aryan 👋</h1>
 
-<h3 align="center">
-  🚀 Electronics & Communication Engineering Student
-</h3>
+<h3 align="center">🚀 Electronics & Communication Engineering Student</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=00D9FF&center=true&vCenter=true&width=650&lines=Embedded+Systems+Enthusiast;Robotics+%26+Automation;Space+%26+Defence+Technology;Exploring+the+Universe+of+Technology" />
@@ -78,7 +76,7 @@ Hello! I'm **Suryaa Aryan**, an Electronics and Communication Engineering studen
 <tr>
 <td width="50%" align="center">
 
-### 📡 Soil Moisture RF Attenuation
+### 📡Bits2Wave Hackathon
 
 Estimating soil moisture using 2.4 GHz RF signal attenuation and ESP32 wireless communication.
 
@@ -90,7 +88,7 @@ Estimating soil moisture using 2.4 GHz RF signal attenuation and ESP32 wireless 
 
 <td width="50%" align="center">
 
-### 🛰️ StarForge Lander Orbiter
+### 🛰️ StarForge Hackathon
 
 Lander-Orbiter Store and Forward Communication Link.
 
@@ -99,6 +97,7 @@ Lander-Orbiter Store and Forward Communication Link.
 </a>
 
 </td>
+<td width="50%" align="center">
 </tr>
 </table>
 
@@ -159,12 +158,79 @@ Lander-Orbiter Store and Forward Communication Link.
 
 ---
 
-<!-- ============== PINK SPACE CONTRIBUTION SNAKE ============== -->
+<!-- ============== ORIGINAL CONTRIBUTION SNAKE ============== -->
 
-<h2 align="center">
-  🌌 My Contribution Universe 🐍
-</h2>
+<h2 align="center">🐍 GitHub Contribution Snake</h2>
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Orbitron&size=15&pause=1200&color=EF93C4&center=true&vCenter=true&width=650&lines=Every+Commit+Tells+a+Story;Consistency+
+    src="https://raw.githubusercontent.com/suryaaaryan24suryaa-web/suryaaaryan24suryaa-web/output/github-contribution-grid-snake.svg"
+    width="100%"
+    alt="GitHub Contribution Snake"
+  />
+</p>
+
+---
+
+<!-- ============== CONNECT ============== -->
+
+<h2 align="center">📡 Let's Connect</h2>
+
+<p align="center">
+  Always excited to connect with developers, engineers,
+  innovators and space enthusiasts!
+</p>
+
+<p align="center">
+
+<a href="https://www.linkedin.com/in/suryaa-aryan-57145a384/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://x.com/suryaa_22aryan">
+  <img src="https://img.shields.io/badge/Follow_on_X-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+
+<a href="mailto:suryaaaryan24suryaa@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="YOUR_PORTFOLIO_URL">
+  <img src="https://img.shields.io/badge/Portfolio-DA70D6?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+<a href="YOUR_RESUME_URL">
+  <img src="https://img.shields.io/badge/Resume-00B4D8?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" />
+</a>
+
+</p>
+
+---
+
+<!-- ============== SPACE FOOTER ============== -->
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0F3B65,100:00B4D8&height=110&section=footer&animation=fadeIn" width="100%" />
+</p>
+
+<h2 align="center">
+  🌌 Thanks for Visiting My GitHub Profile! 🚀
+</h2>
+
+<h1 align="center">✨ SURYAA ARYAN ✨</h1>
+
+<h3 align="center">
+  Electronics & Communication Engineering Student
+</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1500&color=00D9FF&center=true&vCenter=true&width=650&lines=Dream+Beyond+Limits;Explore+the+Unknown;Build+the+Future;The+Universe+is+Waiting+to+be+Explored" />
+</p>
+
+<p align="center">
+  <i>✦ Dream Beyond Limits | Explore the Unknown | Build the Future ✦</i>
+</p>
+
+<p align="center">
+  🚀 &nbsp; <b>KEEP EXPLORING. KEEP BUILDING.</b> &nbsp; 🚀
+</p>
